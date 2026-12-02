@@ -1,0 +1,6 @@
+{
+  "name": "Civic Survey — Procedural OSM Urban Engine",
+  "description": "Procedural 3D urban environment generator built from OpenStreetMap roads, buildings, and terrain with symmetrical facades and a muted abandoned aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
